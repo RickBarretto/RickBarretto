@@ -4,17 +4,18 @@ Architecture vocabulary
 Use the project's domain names for concepts such as orders or releases. Use
 these terms to explain how the code handles them.
 
-| Term | Meaning |
-| ---- | ------- |
-| Vertical slice | Code and tests organized around one user-facing capability across the layers it touches. |
-| Module | A function, object, package, or feature slice with a contract and code that fulfills it. |
-| Interface | The caller's contract, including accepted inputs, ordering, errors, configuration, and side effects. |
-| Implementation | The code and private collaborators that fulfill the contract. |
-| Depth | How much useful behavior callers get for how little they have to learn. |
-| Seam | A place where behavior can be substituted through a contract. |
-| Adapter | A concrete implementation used at a seam, such as a store backed by a database. |
-| Leverage | The behavior callers can reuse through a small interface. |
-| Locality | How much of a rule and its verification a maintainer can find in one place. |
+| Term           | Meaning                                                                                              |
+| -------------- | ---------------------------------------------------------------------------------------------------- |
+| Vertical slice | Code and tests organized around one user-facing capability across the layers it touches.             |
+| Module         | A function, object, package, or feature slice with a contract and code that fulfills it.             |
+| Interface      | The caller's contract, including accepted inputs, ordering, errors, configuration, and side effects. |
+| Implementation | The code and private collaborators that fulfill the contract.                                        |
+| Depth          | How much useful behavior callers get for how little they have to learn.                              |
+| Seam           | A place where behavior can be substituted through a contract.                                        |
+| Adapter        | A concrete implementation used at a seam, such as a store backed by a database.                      |
+| Leverage       | The behavior callers can reuse through a small interface.                                            |
+| Locality       | How much of a rule and its verification a maintainer can find in one place.                          |
+
 
 Reading the code
 ----------------
