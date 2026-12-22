@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="342" viewBox="0 0 1000 342">
+  <title>Rick Barretto — Software developer and open-source maintainer</title>
+  <style>
+    #plane { animation: fly 17s linear -4s infinite }
+    #water { animation: tide 2s ease-in-out infinite alternate }
+    #lights { animation: glow 3s ease-in-out infinite alternate }
+    @keyframes fly { from {transform:translate(1030px,35px)} to {transform:translate(-160px,95px)} }
+    @keyframes tide { to { transform:translateX(-20px); opacity:.5 } }
+    @keyframes glow { to {opacity:.32} }
+    #boat { animation: cross 12s linear -6s infinite }
+    #crown { animation: breeze 3s ease-in-out infinite alternate }
+    #beacon { animation: glow 1s ease-in-out infinite alternate }
+    @keyframes cross { from {transform:translate(1080px,283px)} 80% {opacity:1} to {transform:translate(510px,283px);opacity:0} }
+    @keyframes breeze { from {transform:rotate(-4deg)} to {transform:rotate(5deg)} }
+    @media(prefers-reduced-motion:reduce){#plane,#water,#lights,#boat,#crown,#beacon{animation:none}}
+  </style>
+  <defs>
+    <clipPath id="frame">
+      <path d="M52 0H900Q1000 0 1000 100V279Q1000 320 950 324Q386 366 38 306Q0 299 0 259V52Q0 0 52 0Z"/>
+    </clipPath>
+    <linearGradient id="shade">
+      <stop stop-color="#270849"/><stop offset="1" stop-color="#270849" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#311472"/><stop offset=".37" stop-color="#dc368f"/>
+      <stop offset=".66" stop-color="#ff9761"/><stop offset=".67" stop-color="#a538a2"/><stop offset="1" stop-color="#220e54"/>
+    </linearGradient>
+    <linearGradient id="ink" x2="0" y2="1">
+      <stop stop-color="#fffacf"/><stop offset="1" stop-color="#ffaccc"/>
+    </linearGradient>
+    <pattern id="windows" width="16" height="12" patternUnits="userSpaceOnUse">
+      <path fill="#71fce5" d="M1 1h8v3H1z"/>
+    </pattern>
+    <g id="palm">
+      <path d="M0 0Q-15 110 1 310H28Q-6 140 4 0"/>
+      <g id="crown">
+      <path id="fan" d="M0 0Q62 -69 128 13L99 -4 103 4 85 -11 91 1 70 -14 78 1 60 -14 66 -4 46 -13 48 -7Z"/>
+      <use xlink:href="#fan" transform="rotate(38)"/>
+      <use xlink:href="#fan" transform="rotate(73) scale(.7)"/>
+      <use xlink:href="#fan" transform="rotate(-48)"/>
+      <use xlink:href="#fan" transform="scale(-1 1) rotate(-32)"/>
+      <use xlink:href="#fan" transform="scale(-1 1) rotate(12)"/>
+      <use xlink:href="#fan" transform="scale(-1 1) rotate(51)"/>
+    </g>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+  <rect width="1000" height="350" fill="url(#sky)"/>
+  <circle cx="746" cy="152" r="84" fill="#ffda89"/>
+  <path id="plane" transform="translate(690 53)" fill="#fffad4" d="M0 0l11 -2 10 -8 3 1 -5 7 10 1 5 -4 2 1 -3 6 -14 1 5 6 -3 1 -10 -7Z M39 0l116 -2 -104 3Z"/>
+  <path fill="#612374" d="M0 222H540V178H577V195H620V160H653V206H713V181H747V202H864V152H970V212H1000V236H0Z"/>
+  <path fill="#210f49" d="M0 234L520 228H602V207H651V187H690V211H741V159H752V144H781V158H791V204H817V109H828V93H855V110H868V184H932V162H1000V239H0Z"/>
+  <path id="lights" fill="url(#windows)" d="M750 167H786V214H750Z M825 118H860V193H825Z M655 193H682V219H655Z"/>
+  <path id="water" fill="#ff89ad" d="M440 244h435l-227 5z M646 258h151l-89 4z M500 270h358l-176 4z M666 282h212l-128 4z M413 297h298l-139 3z M719 309h131l-94 4z"/>
+  <circle id="beacon" cx="840" cy="89" r="3" fill="#fff4ce"/>
+  <g id="boat" transform="translate(795 283)">
+    <path fill="#fff2c2" d="M0 0L88 -2 66 5H19Z M66 2l22 -9 -5 6 37 -2 -20 4 54 2 -88 2Z"/>
+    <path fill="#280e50" d="M14 -1l22 -10h20l8 10zM7 2h65v3H20Z"/>
+  </g>
+  <rect width="630" height="315" fill="url(#shade)" opacity=".54"/>
+  <g fill="#180d39">
+    <use xlink:href="#palm" transform="translate(931 47) rotate(8) scale(1.2)"/>
+    <use xlink:href="#palm" transform="translate(70 87) rotate(-7)"/>
+    <path d="M0 277Q370 349 1000 298V342H0Z"/>
+  </g>
+  <g transform="translate(151 0) skewX(-10)" font-family="Arial, sans-serif" font-weight="900" letter-spacing="-7" font-size="113" stroke-linejoin="round">
+    <text id="name" x="24" y="131" stroke="#280d4c" stroke-width="9" fill="#280d4c">Rick<tspan x="24" y="222">Barretto</tspan></text>
+    <use xlink:href="#name" transform="translate(-4 -7)" style="filter:drop-shadow(2px 4px #1ae1db)"/>
+    <text x="20" y="124" fill="url(#ink)" stroke="#ffe1cd" stroke-width="2">Rick<tspan x="20" y="215">Barretto</tspan></text>
+  </g>
+  <text x="146" y="271" fill="#fff" font-family="monospace" font-weight="bold" font-size="19" letter-spacing="3">SOFTWARE + OPEN SOURCE</text>
+  </g>
+</svg>
